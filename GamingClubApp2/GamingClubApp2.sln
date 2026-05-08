@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GamingClubApp2", "GamingClubApp2.csproj", "{EEE5ED13-D4D8-447D-9ABC-437C2778C98B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEE5ED13-D4D8-447D-9ABC-437C2778C98B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEE5ED13-D4D8-447D-9ABC-437C2778C98B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEE5ED13-D4D8-447D-9ABC-437C2778C98B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEE5ED13-D4D8-447D-9ABC-437C2778C98B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {21845435-EFE3-4E2E-B45C-C6C7533E3369}
+	EndGlobalSection
+EndGlobal
