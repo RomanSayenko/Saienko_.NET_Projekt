@@ -1,0 +1,63 @@
+﻿@model IEnumerable<GamingClubApp2.Models.Reservation>
+
+<h2 id="textik">Всі резервації</h2>
+
+<div class="reservation-list">
+
+    @foreach (var item in Model)
+    {
+        var statusClass = item.Status?.ToLower();
+
+        <div class="reservation-card">
+
+            <h3>Резервація #@item.Id</h3>
+
+            <div class="reservation-info">
+
+                <p>
+                    <strong>Користувач:</strong>
+                    @item.User?.Email
+                </p>
+
+                <p>
+                    <strong>Початок:</strong>
+                    @item.StartTime
+                </p>
+
+                <p>
+                    <strong>Кінець:</strong>
+                    @item.EndTime
+                </p>
+
+                <p>
+                    <strong>ПК:</strong>
+                    @(item.ComputerId != null ? item.ComputerId.ToString() : "-")
+                </p>
+
+                <p>
+                    <strong>Кімната:</strong>
+                    @(item.RoomId != null ? item.RoomId.ToString() : "-")
+                </p>
+
+                <p class="status @statusClass">
+                    @item.Status
+                </p>
+
+            </div>
+
+            <div class="reservation-actions">
+
+                <a asp-action="Edit" asp-route-id="@item.Id">
+                    Редагувати
+                </a>
+
+                <a asp-action="Delete" asp-route-id="@item.Id">
+                    Видалити
+                </a>
+
+            </div>
+
+        </div>
+    }
+
+</div>

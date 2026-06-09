@@ -9,8 +9,80 @@
       "PackagePath": "staticwebassets\\css\\site.css"
     },
     {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
       "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\favicon.ico",
       "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\PCS.png",
+      "PackagePath": "staticwebassets\\images\\PCS.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\akcjia1.png",
+      "PackagePath": "staticwebassets\\images\\akcjia1.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\akcjia2.png",
+      "PackagePath": "staticwebassets\\images\\akcjia2.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\akcjia3.png",
+      "PackagePath": "staticwebassets\\images\\akcjia3.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\avatar.png",
+      "PackagePath": "staticwebassets\\images\\avatar.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\banner2.png",
+      "PackagePath": "staticwebassets\\images\\banner2.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\bg.png",
+      "PackagePath": "staticwebassets\\images\\bg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\bg2.png",
+      "PackagePath": "staticwebassets\\images\\bg2.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\device1.png",
+      "PackagePath": "staticwebassets\\images\\device1.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\device2.png",
+      "PackagePath": "staticwebassets\\images\\device2.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\device3.png",
+      "PackagePath": "staticwebassets\\images\\device3.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\info.png",
+      "PackagePath": "staticwebassets\\images\\info.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\info2.png",
+      "PackagePath": "staticwebassets\\images\\info2.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\statistics1.png",
+      "PackagePath": "staticwebassets\\images\\statistics1.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\statistics2.png",
+      "PackagePath": "staticwebassets\\images\\statistics2.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\images\\statistics3.png",
+      "PackagePath": "staticwebassets\\images\\statistics3.png"
     },
     {
       "Id": "C:\\Users\\User\\source\\repos\\Saienko_.NET_Projekt\\GamingClubApp2\\wwwroot\\js\\site.js",

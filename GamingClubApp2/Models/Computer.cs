@@ -7,7 +7,7 @@
         public string Description { get; set; }
 
         public int RoomId { get; set; }
-        public Room Room { get; set; }
+        public Room? Room { get; set; }
 
         public List<Reservation> Reservations { get; set; } = new();
     }

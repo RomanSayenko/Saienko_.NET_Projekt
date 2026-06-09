@@ -1,0 +1,57 @@
+﻿@{
+    ViewData["Title"] = "Новини";
+    Layout = "_Layout";
+}
+
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <a asp-controller="Home" asp-action="Index">
+                <img src="~/images/logo.png" id="logotip" />
+            </a>
+        </div>
+
+        <ul class="nav">
+            <li><a asp-controller="Home" asp-action="About">Загальна інформація</a></li>
+            <li><a asp-controller="Reservations" asp-action="Create">Бронювання</a></li>
+            <li><a asp-controller="Home" asp-action="News" id="n">Новини</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="hero2">
+    <div class="container">
+        <p id="turnir">
+            <b>ВЕЛИКИЙ<br> ТУРНІР ПО CS2</b>
+        </p>
+
+        <a href="https://www.pglesports.com/cs2/pgl-major-singapore-2026/">
+            <button id="read">Читати далі</button>
+        </a>
+    </div>
+</section>
+
+<section class="container">
+    <h2>Новини та актуальності</h2>
+
+    <div id="news">
+
+        <div class="news-item">
+            <h3>Турнір по CS2</h3>
+            <p>Натисни щоб прочитати більше...</p>
+        </div>
+
+        <a href="https://www.dota2.com/newsentry/512986184073347348" id="dota">
+            <div class="news-item">
+                <h3>Новий патч Dota 2</h3>
+                <p>Оновлення гри...</p>
+            </div>
+        </a>
+
+        <div class="news-item">
+            <h3>VR-зона відкрито</h3>
+            <p>Спробуй нові технології...</p>
+        </div>
+
+    </div>
+</section>

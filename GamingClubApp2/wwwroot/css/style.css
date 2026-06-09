@@ -1,0 +1,568 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1b1b1b;
+    color: white;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+    background: #111;
+}
+
+    .header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+.logo {
+    color: #BA3808;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+    .nav a {
+        color: white;
+        text-decoration: none;
+    }
+
+        .nav a:hover {
+            color: #BA3808;
+        }
+
+/* HERO (MAIN BANNER) */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/images/bg2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: black;
+    padding: 100px 0;
+    margin-bottom: 50px;
+}
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero button {
+        padding: 10px 20px;
+        background: #BA3808;
+        border: none;
+        cursor: pointer;
+    }
+
+/* SECTIONS */
+section {
+    padding: 20px 0;
+}
+
+/* FOOTER */
+.footer {
+    border-top: 2px solid #BA3808;
+    background: #111;
+    text-align: center;
+    padding: 20px;
+}
+
+/* LOGO */
+#logotip {
+    height: 80px;
+    width: 90px;
+}
+
+/* MENU ACTIVE LINE */
+#a, #b, #n, #h {
+    border-bottom: 2px solid #BA3808;
+}
+
+.header {
+    background: #111;
+    border-bottom: 2px solid #BA3808;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    gap: 20px;
+    border-top: 2px solid #BA3808;
+    border-bottom: 2px solid #BA3808;
+}
+
+#inf1, #inf2 {
+    width: 350px;
+    height: 200px;
+}
+
+#inf1 {
+    margin-left: 50px;
+}
+
+#club, #info {
+    margin-left: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* PROMOTIONS */
+.promotions {
+    display: flex;
+    gap: 70px;
+}
+
+#ak1, #ak2 {
+    width: 250px;
+    height: 200px;
+}
+
+#ak1 {
+    margin-left: 50px;
+}
+
+#actakc {
+    margin-left: 50px;
+}
+
+/* ABOUT PAGE LAYOUT */
+#row {
+    display: flex;
+    gap: 40px;
+}
+
+#devices {
+    display: flex;
+    gap: 20px;
+}
+
+#dev, #dev2 {
+    width: 180px;
+    height: 180px;
+}
+
+#dev2 {
+    margin-right: 90px;
+}
+
+#textik {
+    margin-left: 40px;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* CONTACTS */
+#devcontacts {
+    display: flex;
+    gap: 20px;
+}
+
+#contacts {
+    padding: 30px;
+    display: flex;
+    gap: 20px;
+    border-top: 2px solid #BA3808;
+    border-left: 2px solid #BA3808;
+}
+
+#contactinfo {
+    font-size: 20px;
+}
+
+#statistics {
+    display: flex;
+    gap: 20px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+}
+
+input, select, button {
+    padding: 4px;
+    height: 35px;
+    width: 450px;
+}
+input[type="checkbox"] {
+        width: auto;
+        height: auto;
+        margin-right: 8px;
+        vertical-align: middle;
+    }
+
+
+button {
+    background: orange;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 5px rgba(255, 165, 0, 0.2);
+}
+
+    button:hover {
+        box-shadow: 0 0 20px rgba(255, 165, 0, 0.6), 0 0 40px rgba(255, 165, 0, 0.4);
+        background-color: rgb(255, 165, 0);
+    }
+
+/* NEWS */
+.news-item {
+    background: #222;
+    padding: 20px;
+    margin: 10px 0;
+    border-left: 3px solid orange;
+}
+
+/* BOOKING */
+#reservation {
+    display: flex;
+}
+
+#resform {
+    padding: 20px;
+    margin-left: 40px;
+}
+
+#pk {
+    width: 600px;
+    height: 500px;
+}
+
+#bookingForm, #textform, #status {
+    padding-left: 100px;
+    width: 600px;
+}
+
+#loc {
+    margin-top: 20px;
+}
+
+/* NEWS BLOCK */
+#news {
+    display: flex;
+    gap: 40px;
+}
+
+/* HERO 2 */
+.hero2 {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/images/banner2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: black;
+    margin-bottom: 10px;
+    padding: 100px 0;
+}
+
+    .hero2 h1 {
+        font-size: 48px;
+    }
+
+    .hero2 button {
+        padding: 10px 20px;
+        background: #BA3808;
+        border: none;
+        cursor: pointer;
+    }
+
+/* TEXT STYLES */
+#turnir, #ready, #clubtop {
+    font-size: 24px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#read {
+    color: bisque;
+    font-size: 20px;
+    padding: 2px;
+}
+
+/* LINKS */
+#dota {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+/* BUTTON EFFECTS */
+.hero button,
+.hero2 button {
+    transition: 0.3s ease;
+    box-shadow: 0 0 5px rgba(255, 69, 0, 0.2);
+}
+
+    .hero button:hover,
+    .hero2 button:hover {
+        box-shadow: 0 0 20px rgba(255, 69, 0, 0.6), 0 0 40px rgba(255, 69, 0, 0.4);
+        background-color: #ff5722;
+    }
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.auth-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-panel {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.role {
+    font-size: 12px;
+    color: orange;
+}
+.active-link a {
+    border-bottom: 2px solid #BA3808;
+    padding-bottom: 5px;
+}
+
+/* LOGIN + REGISTER */
+
+.auth-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.auth-card {
+    background: #222;
+    padding: 40px;
+    border-radius: 15px;
+    border: 2px solid #BA3808;
+    width: 450px;
+    box-shadow: 0 0 20px rgba(186, 56, 8, 0.4);
+}
+
+    .auth-card h1 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #BA3808;
+    }
+
+    .auth-card form {
+        width: 100%;
+    }
+
+    .auth-card input {
+        width: 100%;
+        margin-bottom: 15px;
+        background: #111;
+        border: 1px solid #444;
+        color: white;
+    }
+
+    .auth-card button {
+        width: 100%;
+    }
+
+    .auth-card a {
+        color: orange;
+        text-decoration: none;
+    }
+
+        .auth-card a:hover {
+            color: #ff5722;
+        }
+
+    .auth-card label {
+        color: white;
+    }
+
+    .auth-card .checkbox label {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+    .auth-card input[type="checkbox"] {
+        width: auto;
+        height: auto;
+        margin: 0;
+    }
+
+    .auth-card .checkbox {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+       .auth-card .checkbox label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.reservation-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+}
+
+.reservation-card {
+    background: #222;
+    border-left: 4px solid #BA3808;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+    .reservation-card:hover {
+        transform: scale(1.01);
+        box-shadow: 0 0 20px rgba(255,69,0,0.3);
+    }
+
+    .reservation-card h3 {
+        margin-top: 0;
+        color: #ff7849;
+    }
+
+.reservation-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+    .reservation-info p {
+        margin: 0;
+        font-size: 16px;
+    }
+
+.status {
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 8px;
+}
+
+    .status.pending {
+        background: orange;
+        color: black;
+    }
+
+    .status.approved {
+        background: limegreen;
+        color: white;
+    }
+
+    .status.rejected {
+        background: crimson;
+        color: white;
+    }
+
+.reservation-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+    .reservation-actions a {
+        text-decoration: none;
+        background: #BA3808;
+        padding: 8px 16px;
+        border-radius: 8px;
+        color: white;
+        transition: 0.3s ease;
+    }
+
+        .reservation-actions a:hover {
+            background: #ff5722;
+        }
+
+.admin-panel {
+    padding: 50px;
+}
+
+.admin-title {
+    font-size: 42px;
+    margin-bottom: 40px;
+    color: #ff7849;
+    text-align: center;
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.admin-card {
+    background: #222;
+    border: 2px solid #BA3808;
+    border-radius: 16px;
+    padding: 40px 20px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+    .admin-card:hover {
+        transform: translateY(-5px);
+        background: #2c2c2c;
+        box-shadow: 0 0 25px rgba(255,69,0,0.5);
+    }
+
+    .admin-card h2 {
+        font-size: 50px;
+        margin-bottom: 15px;
+    }
+
+    .admin-card h3 {
+        margin-bottom: 10px;
+        color: #ff7849;
+    }
+
+    .admin-card p {
+        color: #ccc;
+        font-size: 15px;
+    }
+
+.news-tags {
+    margin: 10px 0;
+}
+
+.tag-badge {
+    display: inline-block;
+    background: #BA3808;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 15px;
+    margin-right: 5px;
+    font-size: 12px;
+}

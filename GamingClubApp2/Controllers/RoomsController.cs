@@ -7,11 +7,14 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using GamingClubApp2.Data;
 using GamingClubApp2.Models;
+using Microsoft.AspNetCore.Authorization;
 
 namespace GamingClubApp2.Controllers
 {
+    [Authorize(Roles = "Admin")]
     public class RoomsController : Controller
     {
+
         private readonly AppDbContext _context;
 
         public RoomsController(AppDbContext context)
@@ -22,9 +25,10 @@ namespace GamingClubApp2.Controllers
         // GET: Rooms
         public async Task<IActionResult> Index()
         {
-              return _context.Rooms != null ? 
-                          View(await _context.Rooms.ToListAsync()) :
-                          Problem("Entity set 'AppDbContext.Rooms'  is null.");
+            var rooms = _context.Rooms.Where(r => r.Type == RoomType.Private);
+               
+
+            return View(await rooms.ToListAsync());
         }
 
         // GET: Rooms/Details/5
@@ -56,7 +60,7 @@ namespace GamingClubApp2.Controllers
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("Id,Name,Capacity,Description")] Room room)
+        public async Task<IActionResult> Create([Bind("Id,Name,Capacity,Description,Type")] Room room)
         {
             if (ModelState.IsValid)
             {
@@ -88,7 +92,7 @@ namespace GamingClubApp2.Controllers
         // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Edit(int id, [Bind("Id,Name,Capacity,Description")] Room room)
+        public async Task<IActionResult> Edit(int id, [Bind("Id,Name,Capacity,Description,Type")] Room room)
         {
             if (id != room.Id)
             {

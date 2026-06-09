@@ -1,0 +1,26 @@
+﻿@model GamingClubApp2.Models.News
+
+<h2>Створити новину</h2>
+
+<form asp-action="Create" method="post">
+
+    <input asp-for="Title" placeholder="Заголовок" />
+    <textarea asp-for="Content" placeholder="Текст"></textarea>
+    <div class="form-group">
+    <label>Теги</label>
+
+        @foreach (var tag in ViewBag.Tags)
+        {
+            <div>
+                <input type="checkbox"
+                       name="selectedTags"
+                       value="@tag.Id" />
+
+                @tag.Name
+            </div>
+        }
+    </div>
+
+    <button type="submit">Зберегти</button>
+
+</form>

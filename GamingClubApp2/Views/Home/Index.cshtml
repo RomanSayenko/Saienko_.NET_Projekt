@@ -1,8 +1,67 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+
+<section class="hero">
+  <div class="container">
+
+    <p id="ready">
+      <b>ГОТОВІ ДО ПЕРЕМОГИ?</b>
+        <br /> <br />
+
+    
+      <b>Найкращий комп'ютерний клуб у твоєму місті</b>
+   
+      <br /> <br />
+    <a asp-controller="Reservations" asp-action="Create">
+      <button id="read">
+        Забронювати зараз
+      </button>
+    </a>
+     </p>
+
+  </div>
+</section>
+
+<section class="about">
+
+   <div>
+        <h2 id="textik">Про клуб</h2>
+        <p id="textik">
+            CYBERPLAY — це більше, ніж просто комп'ютерний клуб. Це місце, де народжуються чемпіони, місце для друзів, спільнота справжніх ентузіастів кіберспорту. Де потужне обладнання, зручні крісла та ідеальна атмосфера створенні для твоїх найгучніших перемог.
+        </p>
+    </div>
+
+
+  <div class="container">
+    <img src="~/images/info.png" id="inf1">
+  </div>
+
+  <div class="container">
+    <img src="~/images/info2.png" id="inf2">
+  </div>
+
+</section>
+
+<h2 id="actakc">Актуальні акції</h2>
+
+<section class="promotions">
+
+  <div class="cards">
+    <div>
+      <img src="~/images/akcjia1.png" id="ak1">
+    </div>
+  </div>
+
+  <div class="cards">
+    <div>
+      <img src="~/images/akcjia2.png" id="ak2">
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+    <p>© 2026 CyberPlay</p>
+</footer>

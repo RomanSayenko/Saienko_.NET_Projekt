@@ -1,0 +1,97 @@
+﻿@model GamingClubApp2.Models.Reservation
+
+@{
+    ViewData["Title"] = "Booking";
+}
+
+<link rel="stylesheet" href="~/style.css" asp-append-version="true" />
+
+<section id="reservation">
+
+    <div id="resform">
+
+        <h2 id="textform">Забронювати місце</h2>
+
+        <form asp-action="Create" method="post">
+
+            <div asp-validation-summary="All" class="error-box"></div>
+
+            <label>Початок</label>
+            <input asp-for="StartTime" type="datetime-local" required />
+
+            <label>Кінець</label>
+            <input asp-for="EndTime" type="datetime-local" required />
+
+            <label>ПК</label>
+            <select asp-for="ComputerId" asp-items="ViewBag.ComputerId" id="pcSelect">
+                <option value="">Виберіть ПК</option>
+            </select>
+
+            <label>Кімната</label>
+            <select asp-for="RoomId" asp-items="ViewBag.RoomId" id="roomSelect">
+                <option value="">Виберіть кімнату</option>
+            </select>
+
+            <button type="submit">Забронювати</button>
+
+        </form>
+
+        <br />
+
+        <a asp-action="MyReservations" asp-controller="Reservations">
+            Мої резервації
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+    <p>© 2026 CyberPlay</p>
+</footer>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script>
+    function roundUpToHalfHour(date) {
+        let d = new Date(date);
+        let m = d.getMinutes();
+
+        if (m > 0 && m <= 30) {
+            d.setMinutes(30, 0, 0);
+        }
+        else if (m > 30) {
+            d.setHours(d.getHours() + 1);
+            d.setMinutes(0, 0, 0);
+        }
+        else {
+            d.setMinutes(0, 0, 0);
+        }
+
+        return d;
+    }
+
+    function formatForInput(date) {
+        const pad = (n) => n < 10 ? "0" + n : n;
+
+        return date.getFullYear() + "-" +
+            pad(date.getMonth() + 1) + "-" +
+            pad(date.getDate()) + "T" +
+            pad(date.getHours()) + ":" +
+            pad(date.getMinutes());
+    }
+
+    document.getElementById("StartTime").addEventListener("change", function () {
+        if (!this.value) return;
+
+        let rounded = roundUpToHalfHour(this.value);
+        this.value = formatForInput(rounded);
+    });
+
+    document.getElementById("EndTime").addEventListener("change", function () {
+        if (!this.value) return;
+
+        let rounded = roundUpToHalfHour(this.value);
+        this.value = formatForInput(rounded);
+    });
+    </script>
+}

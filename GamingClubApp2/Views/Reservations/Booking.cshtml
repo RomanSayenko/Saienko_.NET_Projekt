@@ -1,0 +1,77 @@
+﻿@{
+    ViewData["Title"] = "Booking";
+}
+
+<link rel="stylesheet" href="~/css/style.css" />
+
+<header class="header">
+  <div class="container">
+    <div class="logo">
+      <a href="/Home/Index"><img src="~/images/logo.png" id="logotip"></a>
+    </div>
+
+    <ul class="nav">
+      <li><a href="/About">Загальна інформація</a></li>
+      <li><a href="/Reservation/Booking">Бронювання</a></li>
+      <li><a href="/News">Новини</a></li>
+    </ul>
+  </div>
+</header>
+
+<section id="reservation">
+  <div id="resform">
+
+    <h2 id="textform">Забронювати місце</h2>
+
+    <form id="bookingForm">
+
+      <label>Тип rezerwacji</label>
+      <select id="type">
+        <option value="pc">Komputer</option>
+        <option value="room">Pokój</option>
+      </select>
+
+      <label>Imię</label>
+      <input type="text" id="name" required />
+
+      <label>Dzień rezerwacji</label>
+      <input type="date" id="date" required />
+
+      <label>Początek</label>
+      <input type="time" id="startTime" required />
+
+      <label>Koniec</label>
+      <input type="time" id="endTime" required />
+
+      <label>PC</label>
+      <select id="pc">
+        <option value="1">PC 1</option>
+        <option value="2">PC 2</option>
+        <option value="3">PC 3</option>
+        <option value="4">PC 4</option>
+        <option value="5">PC 5</option>
+        <option value="6">PC 6</option>
+        <option value="7">PC 7</option>
+        <option value="8">PC 8</option>
+        <option value="9">PC 9</option>
+        <option value="10">PC 10</option>
+      </select>
+
+      <button type="submit">Zarezerwuj</button>
+
+    </form>
+
+    <div id="status"></div>
+
+  </div>
+
+  <div id="loc">
+    <img src="~/images/PCS.png" id="pk">
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 CyberPlay</p>
+</footer>
+
+<script src="~/js/script.js"></script>

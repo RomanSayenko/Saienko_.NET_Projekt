@@ -1,0 +1,34 @@
+﻿@model List<GamingClubApp2.Models.News>
+
+<h2>Новини</h2>
+
+@if (User.IsInRole("Admin") || User.IsInRole("SMM"))
+{
+        <a asp-action="Create">+ Додати новину</a>
+}
+
+@foreach (var item in Model)
+{
+        <div class="news-item">
+            <h3>@item.Title</h3>
+            <p>@item.Content</p>
+             @if (item.Tags != null && item.Tags.Any())
+              {
+            <div class="news-tags">
+                @foreach (var tag in item.Tags)
+                {
+                        <span class="tag-badge">@tag.Name</span>
+                }
+            </div>
+        }
+            <small>@item.CreatedAt</small>
+
+            <a asp-action="Details" asp-route-id="@item.Id">Читати</a>
+
+        @if (User.IsInRole("Admin") || User.IsInRole("SMM"))
+        {
+                    <a asp-action="Edit" asp-route-id="@item.Id">Редагувати</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id">Видалити</a>
+        }
+        </div>
+}

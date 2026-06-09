@@ -1,32 +1,47 @@
-﻿using GamingClubApp2.Models;
+﻿using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
-using System.Diagnostics;
+using GamingClubApp2.Models;
 
 namespace GamingClubApp2.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly ILogger<HomeController> _logger;
+        private readonly UserManager<User> _userManager;
 
-        public HomeController(ILogger<HomeController> logger)
+        public HomeController(UserManager<User> userManager)
         {
-            _logger = logger;
+            _userManager = userManager;
         }
 
+        // Головна сторінка
         public IActionResult Index()
         {
             return View();
         }
 
-        public IActionResult Privacy()
+        // Про клуб
+        public IActionResult About()
         {
             return View();
         }
 
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-        public IActionResult Error()
+        // Новини
+        public IActionResult News()
         {
-            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+            return View();
+        }
+
+        // Тимчасово для видачі ролі Admin
+        public async Task<IActionResult> MakeAdmin()
+        {
+            var user = await _userManager.FindByEmailAsync("admin@email.com");
+
+            if (user == null)
+                return Content("User not found");
+
+            await _userManager.AddToRoleAsync(user, "Admin");
+
+            return Content("Admin OK");
         }
     }
 }

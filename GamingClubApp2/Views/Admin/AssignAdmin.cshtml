@@ -1,0 +1,25 @@
+﻿@model IEnumerable<User>
+
+<h2>Призначити роль Admin</h2>
+
+<table class="table">
+    <tr>
+        <th>Email</th>
+        <th>Дія</th>
+    </tr>
+
+    @foreach (var user in Model)
+    {
+            <tr>
+                <td>@user.Email</td>
+
+                <td>
+                    <a asp-action="MakeAdmin"
+                       asp-route-id="@user.Id"
+                       class="btn btn-danger">
+                        Зробити Admin
+                    </a>
+                </td>
+            </tr>
+    }
+</table>

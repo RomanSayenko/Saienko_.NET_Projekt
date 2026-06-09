@@ -1,0 +1,50 @@
+﻿@model IEnumerable<GamingClubApp2.Models.Reservation>
+
+<h2 id="textik">Мої резервації</h2>
+
+<div class="reservation-list">
+
+    @foreach (var item in Model)
+    {
+        var statusClass = item.Status?.ToLower();
+
+        <div class="reservation-card">
+
+            <h3>Резервація #@item.Id</h3>
+
+            <div class="reservation-info">
+
+                <p>
+                    <strong>Початок:</strong>
+                    @item.StartTime
+                </p>
+
+                <p>
+                    <strong>Кінець:</strong>
+                    @item.EndTime
+                </p>
+
+                <p>
+                    <strong>ПК:</strong>
+                    @(item.ComputerId != null ? item.ComputerId.ToString() : "-")
+                </p>
+
+                <p>
+                    <strong>Кімната:</strong>
+                    @(item.RoomId != null ? item.RoomId.ToString() : "-")
+                </p>
+
+                <p class="status @statusClass">
+                    @item.Status
+                </p>
+                    <a asp-action="GeneratePdf"
+       asp-route-id="@item.Id"
+       class="btn btn-primary">
+        Завантажити PDF
+    </a>
+            </div>
+
+        </div>
+    }
+
+</div>

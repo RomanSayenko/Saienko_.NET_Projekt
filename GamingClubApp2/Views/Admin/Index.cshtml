@@ -1,0 +1,102 @@
+﻿@{
+    ViewData["Title"] = "Admin Panel";
+}
+
+<section class="admin-panel">
+
+    <h1 class="admin-title">
+        Адмін панель
+    </h1>
+
+    <div class="admin-grid">
+
+        <a asp-controller="Reservations"
+           asp-action="Index"
+           class="admin-card">
+
+            <h2>📋</h2>
+
+            <h3>Резервації</h3>
+
+            <p>
+                Перегляд усіх бронювань
+            </p>
+
+        </a>
+
+        <a asp-controller="News"
+           asp-action="Index"
+           class="admin-card">
+
+            <h2>📰</h2>
+
+            <h3>Новини</h3>
+
+            <p>
+                Керування новинами
+            </p>
+
+        </a>
+
+        <a asp-controller="Tags"
+   asp-action="Index"
+   class="admin-card">
+
+    <h2>🏷️</h2>
+
+    <h3>Теги</h3>
+
+    <p>
+        Керування тегами новин
+    </p>
+
+</a>
+
+    <a asp-controller="Computers" asp-action="Index" class="admin-card">
+        <h2>💻</h2>
+        <h3>Комп'ютери</h3>
+        <p>Управління комп'ютерами</p>
+    </a>
+
+    <a asp-controller="Rooms" asp-action="Index" class="admin-card">
+        <h2>🚪</h2>
+        <h3>Кімнати</h3>
+        <p>Управління комп'ютерами</p>
+    </a>
+
+<a asp-action="AssignSMM" class="admin-card">
+
+    <h2>⭐</h2>
+    <h3>SMM</h3>
+    <p>
+    Призначити SMM
+    </p>
+</a>
+
+<a asp-action="AssignAdmin" class="admin-card">
+    <h2>🛡️</h2>
+    <h3>Admin</h3>
+    <p>
+    Призначити Admin
+    </p>
+</a>
+
+        <a asp-controller="Home"
+           asp-action="Index"
+           class="admin-card">
+
+            <h2>🏠</h2>
+
+            <h3>На головну</h3>
+
+            <p>
+                Повернення на сайт
+            </p>
+
+        </a>
+
+
+
+    </div>
+
+</section>

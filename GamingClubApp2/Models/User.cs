@@ -1,14 +1,10 @@
-﻿namespace GamingClubApp2.Models
-{
-    public class User
-    {
-        public int Id { get; set; }
-        public string Username { get; set; }
-        public string Email { get; set; }
-        public string PasswordHash { get; set; }
-        public string Role { get; set; }
+﻿using Microsoft.AspNetCore.Identity;
 
-        public List<Reservation> Reservations { get; set; } = new();
-        public List<News> News { get; set; } = new();
+namespace GamingClubApp2.Models
+{
+    public class User : IdentityUser
+    {
+        public ICollection<Reservation> Reservations { get; set; }
+        public ICollection<News> News { get; set; }
     }
 }
