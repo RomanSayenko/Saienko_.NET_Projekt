@@ -63,3 +63,9 @@ git clone https://github.com/RomanSayenko/Saienko_.NET_Projekt
 dotnet restore
 dotnet ef database update
 dotnet run
+
+---
+
+##UWAGA!
+
+- W AdminController zrobić na początku //[Authorize(Roles = "Admin")]
