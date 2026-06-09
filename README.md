@@ -60,3 +60,6 @@ System umożliwia rezerwację komputerów i pokoi, zarządzanie użytkownikami, 
 
 ```bash
 git clone https://github.com/RomanSayenko/Saienko_.NET_Projekt
+dotnet restore
+dotnet ef database update
+dotnet run
